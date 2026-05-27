@@ -1,0 +1,16 @@
+
+> sanjay-health-club@0.1.0 dev
+> next dev --port 3001
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.10:3001
+✓ Ready in 2.6s
+Creating turbopack project {
+  dir: 'C:\\Users\\ADMIN\\OneDrive\\Desktop\\Sanjay Health Club',
+  testMode: true
+}
+
+○ Compiling / ...
+ GET / 200 in 15.3s (next.js: 14.6s, application-code: 751ms)
+ GET / 200 in 234ms (next.js: 46ms, application-code: 188ms)
